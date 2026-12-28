@@ -1,3 +1,5 @@
+python
+sql
 pandas
 numpy
 matplotlib
