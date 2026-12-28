@@ -4,3 +4,6 @@ pandas
 numpy
 matplotlib
 openpyxl
+ipykernel==7.4.0
+notebook
+
